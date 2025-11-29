@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+env/
+checkpoints/
+models/
+data/
+*.pyc
+.DS_Store
+*.onnx
+*.mp4
